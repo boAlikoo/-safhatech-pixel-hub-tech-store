@@ -1,0 +1,74 @@
+[
+  {
+    "id": "computers",
+    "name": {
+      "en": "Computers & Laptops",
+      "ar": "كمبيوترات ولابتوبات"
+    },
+    "icon": "Laptop"
+  },
+  {
+    "id": "components",
+    "name": {
+      "en": "PC Components",
+      "ar": "قطع الكمبيوتر"
+    },
+    "icon": "Cpu"
+  },
+  {
+    "id": "monitors",
+    "name": {
+      "en": "Monitors",
+      "ar": "شاشات"
+    },
+    "icon": "Monitor"
+  },
+  {
+    "id": "keyboards-mice",
+    "name": {
+      "en": "Keyboards & Mice",
+      "ar": "لوحات مفاتيح وماوس"
+    },
+    "icon": "Keyboard"
+  },
+  {
+    "id": "audio",
+    "name": {
+      "en": "Headphones & Headsets",
+      "ar": "سماعات"
+    },
+    "icon": "Headphones"
+  },
+  {
+    "id": "gaming",
+    "name": {
+      "en": "Gaming Gear",
+      "ar": "معدّات الألعاب"
+    },
+    "icon": "Gamepad2"
+  },
+  {
+    "id": "storage",
+    "name": {
+      "en": "Storage",
+      "ar": "وحدات التخزين"
+    },
+    "icon": "HardDrive"
+  },
+  {
+    "id": "networking",
+    "name": {
+      "en": "Networking",
+      "ar": "الشبكات"
+    },
+    "icon": "Router"
+  },
+  {
+    "id": "accessories",
+    "name": {
+      "en": "Accessories",
+      "ar": "إكسسوارات"
+    },
+    "icon": "Cable"
+  }
+]

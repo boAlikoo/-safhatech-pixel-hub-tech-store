@@ -1,0 +1,13 @@
+{
+  "primary": "#3478F6",
+  "primaryDark": "#1F5BD6",
+  "ink": "#18213B",
+  "muted": "#59647F",
+  "line": "#DDE3F1",
+  "surface": "#FFFFFF",
+  "canvas": "#F7F9FF",
+  "footer": "#18213B",
+  "success": "#11845B",
+  "warning": "#B25A0E",
+  "danger": "#D13A3A"
+}

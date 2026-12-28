@@ -1,0 +1,2482 @@
+[
+  {
+    "id": "pixel-hub-gaming-pc-rtx-4070-super",
+    "slug": "pixel-hub-gaming-pc-rtx-4070-super",
+    "categoryId": "computers",
+    "brandId": "pixel-hub",
+    "name": {
+      "en": "PIXEL HUB Gaming PC — RTX 4070 SUPER",
+      "ar": "جهاز ألعاب بيكسل هَب — RTX 4070 SUPER"
+    },
+    "summary": {
+      "en": "Ryzen 7 7700 · RTX 4070 SUPER · 32 GB DDR5",
+      "ar": "رايزن 7 7700 · RTX 4070 SUPER · ذاكرة 32 غيغابايت DDR5"
+    },
+    "description": {
+      "en": "A ready-built 1440p gaming desktop with an AMD Ryzen 7 7700, a GIGABYTE GeForce RTX 4070 SUPER AERO graphics card and 32 GB of DDR5 memory, cooled by a 240 mm liquid cooler in a glass-panel case.",
+      "ar": "جهاز ألعاب مكتبي جاهز لدقة 1440p بمعالج AMD رايزن 7 7700 وكرت شاشة GIGABYTE GeForce RTX 4070 SUPER AERO وذاكرة DDR5 بسعة 32 غيغابايت، مع تبريد مائي 240 مم داخل صندوق بواجهة زجاجية."
+    },
+    "price": 1749,
+    "availability": "in-stock",
+    "featured": true,
+    "arrivalDate": "2026-12-10",
+    "images": [
+      "/images/products/gaming-pc.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Processor",
+          "ar": "المعالج"
+        },
+        "value": {
+          "en": "AMD Ryzen 7 7700 (8 cores)",
+          "ar": "AMD رايزن 7 7700 (8 أنوية)"
+        }
+      },
+      {
+        "label": {
+          "en": "Graphics",
+          "ar": "كرت الشاشة"
+        },
+        "value": {
+          "en": "GIGABYTE GeForce RTX 4070 SUPER AERO OC 12 GB",
+          "ar": "GIGABYTE GeForce RTX 4070 SUPER AERO OC بسعة 12 غيغابايت"
+        }
+      },
+      {
+        "label": {
+          "en": "Memory",
+          "ar": "الذاكرة"
+        },
+        "value": {
+          "en": "32 GB DDR5-6000 (2 × 16 GB)",
+          "ar": "32 غيغابايت DDR5-6000 (2 × 16)"
+        }
+      },
+      {
+        "label": {
+          "en": "Storage",
+          "ar": "التخزين"
+        },
+        "value": {
+          "en": "NVMe PCIe 4.0 SSD",
+          "ar": "قرص NVMe PCIe 4.0"
+        }
+      },
+      {
+        "label": {
+          "en": "Cooling",
+          "ar": "التبريد"
+        },
+        "value": {
+          "en": "240 mm liquid CPU cooler",
+          "ar": "تبريد مائي للمعالج 240 مم"
+        }
+      },
+      {
+        "label": {
+          "en": "Power supply",
+          "ar": "مزوّد الطاقة"
+        },
+        "value": {
+          "en": "750 W 80 PLUS Gold",
+          "ar": "750 واط 80 PLUS Gold"
+        }
+      },
+      {
+        "label": {
+          "en": "Operating system",
+          "ar": "نظام التشغيل"
+        },
+        "value": {
+          "en": "Not included",
+          "ar": "غير مشمول"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "Ryzen 7 7700, 8 cores",
+        "ar": "رايزن 7 7700 بثمانية أنوية",
+        "icon": "Cpu"
+      },
+      {
+        "en": "RTX 4070 SUPER 12 GB",
+        "ar": "RTX 4070 SUPER بسعة 12 غيغابايت",
+        "icon": "Monitor"
+      },
+      {
+        "en": "Glass side panel",
+        "ar": "لوح جانبي زجاجي",
+        "icon": "Sparkles"
+      }
+    ],
+    "options": [
+      {
+        "id": "storage",
+        "label": {
+          "en": "Storage",
+          "ar": "التخزين"
+        },
+        "values": [
+          {
+            "id": "1tb",
+            "label": {
+              "en": "1 TB",
+              "ar": "١ تيرابايت"
+            }
+          },
+          {
+            "id": "2tb",
+            "label": {
+              "en": "2 TB",
+              "ar": "٢ تيرابايت"
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "id": "1tb",
+        "options": {
+          "storage": "1tb"
+        },
+        "price": 1749,
+        "availability": "in-stock"
+      },
+      {
+        "id": "2tb",
+        "options": {
+          "storage": "2tb"
+        },
+        "price": 1829,
+        "availability": "limited"
+      }
+    ],
+    "relatedIds": [
+      "samsung-odyssey-g4-27",
+      "msi-vigor-gk50-elite",
+      "logitech-g-astro-a50"
+    ]
+  },
+  {
+    "id": "iru-mini-pc-core-i5",
+    "slug": "iru-mini-pc-core-i5",
+    "categoryId": "computers",
+    "brandId": "iru",
+    "name": {
+      "en": "iRU Mini PC — Intel Core i5",
+      "ar": "كمبيوتر مصغّر iRU — إنتل كور i5"
+    },
+    "summary": {
+      "en": "Core i5 · 16 GB · Wi-Fi 6",
+      "ar": "كور i5 · ذاكرة 16 غيغابايت · Wi-Fi 6"
+    },
+    "description": {
+      "en": "A palm-sized desktop for offices, reception desks and home study. It mounts behind a monitor and has enough ports for two screens, a wired network and everyday peripherals.",
+      "ar": "كمبيوتر مكتبي بحجم كفّ اليد للمكاتب والاستقبال والدراسة في المنزل. يُثبَّت خلف الشاشة ويضمّ منافذ تكفي لشاشتين وشبكة سلكية والملحقات اليومية."
+    },
+    "price": 429,
+    "availability": "in-stock",
+    "featured": false,
+    "arrivalDate": "2026-11-12",
+    "images": [
+      "/images/products/mini-pc.webp",
+      "/images/products/mini-pc-2.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Processor",
+          "ar": "المعالج"
+        },
+        "value": {
+          "en": "Intel Core i5 (12th gen)",
+          "ar": "إنتل كور i5 (الجيل الثاني عشر)"
+        }
+      },
+      {
+        "label": {
+          "en": "Memory",
+          "ar": "الذاكرة"
+        },
+        "value": {
+          "en": "16 GB DDR4",
+          "ar": "16 غيغابايت DDR4"
+        }
+      },
+      {
+        "label": {
+          "en": "Ports",
+          "ar": "المنافذ"
+        },
+        "value": {
+          "en": "USB-C, 3 × USB-A, 2 × HDMI, Ethernet",
+          "ar": "USB-C و3 × USB-A و2 × HDMI وإيثرنت"
+        }
+      },
+      {
+        "label": {
+          "en": "Wireless",
+          "ar": "الاتصال اللاسلكي"
+        },
+        "value": {
+          "en": "Wi-Fi 6, Bluetooth 5.2",
+          "ar": "Wi-Fi 6 وبلوتوث 5.2"
+        }
+      },
+      {
+        "label": {
+          "en": "Operating system",
+          "ar": "نظام التشغيل"
+        },
+        "value": {
+          "en": "Not included",
+          "ar": "غير مشمول"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "12th-gen Core i5",
+        "ar": "كور i5 من الجيل الثاني عشر",
+        "icon": "Cpu"
+      },
+      {
+        "en": "Dual HDMI output",
+        "ar": "مخرجا HDMI لشاشتين",
+        "icon": "Monitor"
+      }
+    ],
+    "options": [
+      {
+        "id": "storage",
+        "label": {
+          "en": "Storage",
+          "ar": "التخزين"
+        },
+        "values": [
+          {
+            "id": "512gb",
+            "label": {
+              "en": "512 GB",
+              "ar": "٥١٢ غيغابايت"
+            }
+          },
+          {
+            "id": "1tb",
+            "label": {
+              "en": "1 TB",
+              "ar": "١ تيرابايت"
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "id": "512gb",
+        "options": {
+          "storage": "512gb"
+        },
+        "price": 429,
+        "availability": "in-stock"
+      },
+      {
+        "id": "1tb",
+        "options": {
+          "storage": "1tb"
+        },
+        "price": 479,
+        "availability": "in-stock"
+      }
+    ],
+    "relatedIds": [
+      "lg-27-4k-uhd-monitor",
+      "logitech-pebble-2-combo",
+      "acer-wired-keyboard-mouse-combo"
+    ]
+  },
+  {
+    "id": "acer-predator-helios-neo-16",
+    "slug": "acer-predator-helios-neo-16",
+    "categoryId": "computers",
+    "brandId": "acer",
+    "name": {
+      "en": "Acer Predator Helios Neo 16",
+      "ar": "أيسر بريداتور هيليوس نيو 16"
+    },
+    "summary": {
+      "en": "Core i7-14700HX · RTX 4060 · 165 Hz",
+      "ar": "كور i7-14700HX · RTX 4060 · 165 هرتز"
+    },
+    "description": {
+      "en": "A 16-inch gaming laptop with a 14th-gen Intel Core i7, an RTX 4060 laptop GPU and a fast 165 Hz WUXGA display, plus an RGB backlit keyboard.",
+      "ar": "لابتوب ألعاب بشاشة 16 بوصة ومعالج إنتل كور i7 من الجيل الرابع عشر وكرت RTX 4060 وشاشة WUXGA سريعة بتردد 165 هرتز، مع لوحة مفاتيح بإضاءة RGB."
+    },
+    "price": 1249,
+    "availability": "in-stock",
+    "featured": true,
+    "arrivalDate": "2026-12-04",
+    "images": [
+      "/images/products/predator.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Processor",
+          "ar": "المعالج"
+        },
+        "value": {
+          "en": "Intel Core i7-14700HX",
+          "ar": "إنتل كور i7-14700HX"
+        }
+      },
+      {
+        "label": {
+          "en": "Graphics",
+          "ar": "كرت الشاشة"
+        },
+        "value": {
+          "en": "NVIDIA GeForce RTX 4060 Laptop GPU, 8 GB",
+          "ar": "NVIDIA GeForce RTX 4060 للابتوب، 8 غيغابايت"
+        }
+      },
+      {
+        "label": {
+          "en": "Display",
+          "ar": "الشاشة"
+        },
+        "value": {
+          "en": "16″ WUXGA (1920 × 1200), 165 Hz",
+          "ar": "16 بوصة WUXGA (1920 × 1200) بتردد 165 هرتز"
+        }
+      },
+      {
+        "label": {
+          "en": "Memory",
+          "ar": "الذاكرة"
+        },
+        "value": {
+          "en": "16 GB DDR5",
+          "ar": "16 غيغابايت DDR5"
+        }
+      },
+      {
+        "label": {
+          "en": "Keyboard",
+          "ar": "لوحة المفاتيح"
+        },
+        "value": {
+          "en": "RGB backlit, English layout",
+          "ar": "إضاءة RGB، تخطيط إنجليزي"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "165 Hz WUXGA display",
+        "ar": "شاشة WUXGA بتردد 165 هرتز",
+        "icon": "Monitor"
+      },
+      {
+        "en": "Core i7-14700HX",
+        "ar": "معالج كور i7-14700HX",
+        "icon": "Cpu"
+      }
+    ],
+    "options": [
+      {
+        "id": "storage",
+        "label": {
+          "en": "Storage",
+          "ar": "التخزين"
+        },
+        "values": [
+          {
+            "id": "512gb",
+            "label": {
+              "en": "512 GB",
+              "ar": "٥١٢ غيغابايت"
+            }
+          },
+          {
+            "id": "1tb",
+            "label": {
+              "en": "1 TB",
+              "ar": "١ تيرابايت"
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "id": "512gb",
+        "options": {
+          "storage": "512gb"
+        },
+        "price": 1249,
+        "availability": "in-stock"
+      },
+      {
+        "id": "1tb",
+        "options": {
+          "storage": "1tb"
+        },
+        "price": 1329,
+        "availability": "limited"
+      }
+    ],
+    "relatedIds": [
+      "logitech-g-astro-a50",
+      "msi-clutch-gm30",
+      "pixel-hub-xl-desk-mat"
+    ]
+  },
+  {
+    "id": "apple-macbook-air-13-m3",
+    "slug": "apple-macbook-air-13-m3",
+    "categoryId": "computers",
+    "brandId": "apple",
+    "name": {
+      "en": "Apple MacBook Air 13″ (M3)",
+      "ar": "آبل ماك بوك إير 13 بوصة (M3)"
+    },
+    "summary": {
+      "en": "Apple M3 · 16 GB · Silver",
+      "ar": "شريحة M3 · ذاكرة 16 غيغابايت · فضي"
+    },
+    "description": {
+      "en": "A thin, fanless laptop for study and work with the Apple M3 chip, 16 GB of unified memory and a 13.6-inch Liquid Retina display.",
+      "ar": "لابتوب رفيع وصامت بدون مروحة للدراسة والعمل بشريحة Apple M3 وذاكرة موحّدة 16 غيغابايت وشاشة Liquid Retina مقاس 13.6 بوصة."
+    },
+    "price": 1099,
+    "availability": "in-stock",
+    "featured": false,
+    "arrivalDate": "2026-11-20",
+    "images": [
+      "/images/products/macbook.webp",
+      "/images/products/macbook-2.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Chip",
+          "ar": "الشريحة"
+        },
+        "value": {
+          "en": "Apple M3, 8-core CPU, 10-core GPU",
+          "ar": "Apple M3، معالج 8 أنوية ورسوميات 10 أنوية"
+        }
+      },
+      {
+        "label": {
+          "en": "Memory",
+          "ar": "الذاكرة"
+        },
+        "value": {
+          "en": "16 GB unified memory",
+          "ar": "ذاكرة موحّدة 16 غيغابايت"
+        }
+      },
+      {
+        "label": {
+          "en": "Display",
+          "ar": "الشاشة"
+        },
+        "value": {
+          "en": "13.6″ Liquid Retina",
+          "ar": "Liquid Retina مقاس 13.6 بوصة"
+        }
+      },
+      {
+        "label": {
+          "en": "Ports",
+          "ar": "المنافذ"
+        },
+        "value": {
+          "en": "2 × Thunderbolt / USB 4, MagSafe 3",
+          "ar": "2 × Thunderbolt / USB 4 وMagSafe 3"
+        }
+      },
+      {
+        "label": {
+          "en": "Color",
+          "ar": "اللون"
+        },
+        "value": {
+          "en": "Silver",
+          "ar": "فضي"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "Apple M3 chip",
+        "ar": "شريحة Apple M3",
+        "icon": "Cpu"
+      },
+      {
+        "en": "MagSafe charging",
+        "ar": "شحن MagSafe",
+        "icon": "BatteryCharging"
+      },
+      {
+        "en": "13.6″ Liquid Retina",
+        "ar": "Liquid Retina مقاس 13.6 بوصة",
+        "icon": "Monitor"
+      }
+    ],
+    "options": [
+      {
+        "id": "storage",
+        "label": {
+          "en": "Storage",
+          "ar": "التخزين"
+        },
+        "values": [
+          {
+            "id": "256gb",
+            "label": {
+              "en": "256 GB",
+              "ar": "٢٥٦ غيغابايت"
+            }
+          },
+          {
+            "id": "512gb",
+            "label": {
+              "en": "512 GB",
+              "ar": "٥١٢ غيغابايت"
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "id": "256gb",
+        "options": {
+          "storage": "256gb"
+        },
+        "price": 1099,
+        "availability": "in-stock"
+      },
+      {
+        "id": "512gb",
+        "options": {
+          "storage": "512gb"
+        },
+        "price": 1299,
+        "availability": "in-stock"
+      }
+    ],
+    "relatedIds": [
+      "pixel-hub-usb-c-hub",
+      "sandisk-extreme-portable-ssd",
+      "apple-airpods-max"
+    ]
+  },
+  {
+    "id": "nvidia-geforce-rtx-5080-founders-edition",
+    "slug": "nvidia-geforce-rtx-5080-founders-edition",
+    "categoryId": "components",
+    "brandId": "nvidia",
+    "name": {
+      "en": "NVIDIA GeForce RTX 5080 Founders Edition",
+      "ar": "NVIDIA GeForce RTX 5080 فاوندرز إديشن"
+    },
+    "summary": {
+      "en": "16 GB GDDR7 · Dual-slot",
+      "ar": "16 غيغابايت GDDR7 · بعرض فتحتين"
+    },
+    "description": {
+      "en": "NVIDIA’s own RTX 5080 design with 16 GB of GDDR7 memory and a compact dual-slot, flow-through cooler for high-refresh 1440p and 4K gaming.",
+      "ar": "تصميم NVIDIA الخاص لكرت RTX 5080 بذاكرة GDDR7 سعة 16 غيغابايت ومبرّد مزدوج الفتحات بتدفّق هواء مباشر، للعب بدقة 1440p و4K بتردد عالٍ."
+    },
+    "price": 1299,
+    "availability": "limited",
+    "featured": true,
+    "arrivalDate": "2026-12-12",
+    "images": [
+      "/images/products/rtx-5080.webp",
+      "/images/products/rtx-5080-2.webp",
+      "/images/products/rtx-5080-3.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "GPU",
+          "ar": "المعالج الرسومي"
+        },
+        "value": {
+          "en": "GeForce RTX 5080",
+          "ar": "GeForce RTX 5080"
+        }
+      },
+      {
+        "label": {
+          "en": "Memory",
+          "ar": "الذاكرة"
+        },
+        "value": {
+          "en": "16 GB GDDR7, 256-bit",
+          "ar": "16 غيغابايت GDDR7، 256 بت"
+        }
+      },
+      {
+        "label": {
+          "en": "Power connector",
+          "ar": "موصل الطاقة"
+        },
+        "value": {
+          "en": "1 × 16-pin (12V-2x6)",
+          "ar": "1 × 16 سن (12V-2x6)"
+        }
+      },
+      {
+        "label": {
+          "en": "Recommended PSU",
+          "ar": "مزوّد الطاقة المقترح"
+        },
+        "value": {
+          "en": "850 W",
+          "ar": "850 واط"
+        }
+      },
+      {
+        "label": {
+          "en": "Outputs",
+          "ar": "المخارج"
+        },
+        "value": {
+          "en": "3 × DisplayPort 2.1b, 1 × HDMI 2.1b",
+          "ar": "3 × DisplayPort 2.1b و1 × HDMI 2.1b"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "16 GB GDDR7",
+        "ar": "ذاكرة GDDR7 بسعة 16 غيغابايت",
+        "icon": "Monitor"
+      },
+      {
+        "en": "Dual-slot design",
+        "ar": "تصميم بعرض فتحتين",
+        "icon": "Sparkles"
+      }
+    ],
+    "relatedIds": [
+      "azza-850w-gold-psu",
+      "gigabyte-x670e-aorus-motherboard",
+      "samsung-odyssey-g4-27"
+    ]
+  },
+  {
+    "id": "gigabyte-x670e-aorus-motherboard",
+    "slug": "gigabyte-x670e-aorus-motherboard",
+    "categoryId": "components",
+    "brandId": "gigabyte",
+    "name": {
+      "en": "GIGABYTE X670E AORUS Motherboard",
+      "ar": "لوحة أم GIGABYTE X670E AORUS"
+    },
+    "summary": {
+      "en": "AM5 · DDR5 · PCIe 5.0 · ATX",
+      "ar": "AM5 · DDR5 · PCIe 5.0 · ATX"
+    },
+    "description": {
+      "en": "An ATX motherboard for AMD Ryzen 7000 and 9000 processors with DDR5 memory support, PCIe 5.0 and large heatsinks over the power stages and M.2 slots.",
+      "ar": "لوحة أم بحجم ATX لمعالجات AMD رايزن 7000 و9000 تدعم ذاكرة DDR5 وPCIe 5.0، مع مشتّتات حرارة كبيرة فوق دوائر الطاقة ومنافذ M.2."
+    },
+    "price": 289,
+    "availability": "in-stock",
+    "featured": false,
+    "arrivalDate": "2026-10-28",
+    "images": [
+      "/images/products/aorus-board.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Socket",
+          "ar": "المقبس"
+        },
+        "value": {
+          "en": "AMD AM5",
+          "ar": "AMD AM5"
+        }
+      },
+      {
+        "label": {
+          "en": "Chipset",
+          "ar": "الشريحة"
+        },
+        "value": {
+          "en": "AMD X670E",
+          "ar": "AMD X670E"
+        }
+      },
+      {
+        "label": {
+          "en": "Memory",
+          "ar": "الذاكرة"
+        },
+        "value": {
+          "en": "4 × DDR5 slots",
+          "ar": "4 منافذ DDR5"
+        }
+      },
+      {
+        "label": {
+          "en": "Form factor",
+          "ar": "المقاس"
+        },
+        "value": {
+          "en": "ATX",
+          "ar": "ATX"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "Ryzen 7000 & 9000 ready",
+        "ar": "يدعم رايزن 7000 و9000",
+        "icon": "Cpu"
+      },
+      {
+        "en": "PCIe 5.0 support",
+        "ar": "دعم PCIe 5.0",
+        "icon": "Sparkles"
+      }
+    ],
+    "relatedIds": [
+      "corsair-vengeance-lpx-ddr4",
+      "asus-rog-strix-lc-iii-360",
+      "azza-850w-gold-psu"
+    ]
+  },
+  {
+    "id": "corsair-vengeance-lpx-ddr4",
+    "slug": "corsair-vengeance-lpx-ddr4",
+    "categoryId": "components",
+    "brandId": "corsair",
+    "name": {
+      "en": "Corsair Vengeance LPX DDR4-3200 Kit",
+      "ar": "طقم ذاكرة كورسير Vengeance LPX DDR4-3200"
+    },
+    "summary": {
+      "en": "Dual-channel kit · Low profile",
+      "ar": "طقم ثنائي القناة · ارتفاع منخفض"
+    },
+    "description": {
+      "en": "A two-module DDR4 desktop memory kit with low-profile aluminium heat spreaders that clear large CPU coolers.",
+      "ar": "طقم ذاكرة DDR4 للكمبيوتر المكتبي من قطعتين بمشتّتات ألومنيوم منخفضة الارتفاع تناسب المبرّدات الكبيرة."
+    },
+    "price": 45,
+    "availability": "in-stock",
+    "featured": false,
+    "arrivalDate": "2026-10-15",
+    "images": [
+      "/images/products/vengeance-ram.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Type",
+          "ar": "النوع"
+        },
+        "value": {
+          "en": "DDR4 desktop (DIMM)",
+          "ar": "DDR4 للكمبيوتر المكتبي (DIMM)"
+        }
+      },
+      {
+        "label": {
+          "en": "Speed",
+          "ar": "السرعة"
+        },
+        "value": {
+          "en": "3200 MT/s",
+          "ar": "3200 MT/s"
+        }
+      },
+      {
+        "label": {
+          "en": "Latency",
+          "ar": "زمن الاستجابة"
+        },
+        "value": {
+          "en": "CL16",
+          "ar": "CL16"
+        }
+      },
+      {
+        "label": {
+          "en": "Voltage",
+          "ar": "الجهد"
+        },
+        "value": {
+          "en": "1.35 V",
+          "ar": "1.35 فولت"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "DDR4-3200 CL16",
+        "ar": "DDR4-3200 CL16",
+        "icon": "Cpu"
+      }
+    ],
+    "options": [
+      {
+        "id": "capacity",
+        "label": {
+          "en": "Kit size",
+          "ar": "سعة الطقم"
+        },
+        "values": [
+          {
+            "id": "16gb",
+            "label": {
+              "en": "16 GB (2 × 8 GB)",
+              "ar": "16 غيغابايت (2 × 8)"
+            }
+          },
+          {
+            "id": "32gb",
+            "label": {
+              "en": "32 GB (2 × 16 GB)",
+              "ar": "32 غيغابايت (2 × 16)"
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "id": "16gb",
+        "options": {
+          "capacity": "16gb"
+        },
+        "price": 45,
+        "availability": "in-stock"
+      },
+      {
+        "id": "32gb",
+        "options": {
+          "capacity": "32gb"
+        },
+        "price": 79,
+        "availability": "in-stock"
+      }
+    ],
+    "relatedIds": [
+      "gigabyte-x670e-aorus-motherboard",
+      "asus-rog-strix-lc-iii-360",
+      "iru-mini-pc-core-i5"
+    ]
+  },
+  {
+    "id": "azza-850w-gold-psu",
+    "slug": "azza-850w-gold-psu",
+    "categoryId": "components",
+    "brandId": "azza",
+    "name": {
+      "en": "AZZA 850W 80 PLUS Gold Power Supply",
+      "ar": "مزوّد طاقة AZZA بقدرة 850 واط 80 PLUS Gold"
+    },
+    "summary": {
+      "en": "ATX 3.1 · PCIe 5.1 · 850 W",
+      "ar": "ATX 3.1 · PCIe 5.1 · 850 واط"
+    },
+    "description": {
+      "en": "An 850 W ATX 3.1 power supply with 80 PLUS Gold efficiency and a native 16-pin connector for current graphics cards.",
+      "ar": "مزوّد طاقة ATX 3.1 بقدرة 850 واط وكفاءة 80 PLUS Gold وموصل أصلي بـ16 سناً لكروت الشاشة الحديثة."
+    },
+    "price": 109,
+    "availability": "in-stock",
+    "featured": false,
+    "arrivalDate": "2026-11-03",
+    "images": [
+      "/images/products/azza-psu.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Wattage",
+          "ar": "القدرة"
+        },
+        "value": {
+          "en": "850 W",
+          "ar": "850 واط"
+        }
+      },
+      {
+        "label": {
+          "en": "Efficiency",
+          "ar": "الكفاءة"
+        },
+        "value": {
+          "en": "80 PLUS Gold",
+          "ar": "80 PLUS Gold"
+        }
+      },
+      {
+        "label": {
+          "en": "Standard",
+          "ar": "المعيار"
+        },
+        "value": {
+          "en": "ATX 3.1, PCIe 5.1",
+          "ar": "ATX 3.1 وPCIe 5.1"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "80 PLUS Gold",
+        "ar": "80 PLUS Gold",
+        "icon": "BatteryCharging"
+      },
+      {
+        "en": "Native 16-pin cable",
+        "ar": "كابل أصلي بـ16 سناً",
+        "icon": "Sparkles"
+      }
+    ],
+    "relatedIds": [
+      "nvidia-geforce-rtx-5080-founders-edition",
+      "gigabyte-x670e-aorus-motherboard",
+      "asus-rog-strix-lc-iii-360"
+    ]
+  },
+  {
+    "id": "asus-rog-strix-lc-iii-360",
+    "slug": "asus-rog-strix-lc-iii-360",
+    "categoryId": "components",
+    "brandId": "asus",
+    "name": {
+      "en": "ASUS ROG Strix LC III 360 Liquid Cooler",
+      "ar": "مبرّد مائي ASUS ROG Strix LC III 360"
+    },
+    "summary": {
+      "en": "360 mm radiator · 3 × 120 mm fans",
+      "ar": "رادياتير 360 مم · 3 مراوح 120 مم"
+    },
+    "description": {
+      "en": "An all-in-one CPU liquid cooler with a 360 mm radiator, three 120 mm fans and braided tubing, for Intel and AMD desktop processors.",
+      "ar": "مبرّد مائي متكامل للمعالج برادياتير 360 مم وثلاث مراوح 120 مم وأنابيب مجدولة، لمعالجات إنتل وAMD المكتبية."
+    },
+    "price": 219,
+    "originalPrice": 249,
+    "availability": "in-stock",
+    "featured": false,
+    "arrivalDate": "2026-11-08",
+    "images": [
+      "/images/products/strix-aio.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Radiator",
+          "ar": "الرادياتير"
+        },
+        "value": {
+          "en": "360 mm",
+          "ar": "360 مم"
+        }
+      },
+      {
+        "label": {
+          "en": "Fans",
+          "ar": "المراوح"
+        },
+        "value": {
+          "en": "3 × 120 mm",
+          "ar": "3 × 120 مم"
+        }
+      },
+      {
+        "label": {
+          "en": "Sockets",
+          "ar": "المقابس"
+        },
+        "value": {
+          "en": "Intel LGA1700 / LGA1851, AMD AM5 / AM4",
+          "ar": "إنتل LGA1700 / LGA1851 وAMD AM5 / AM4"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "Intel and AMD sockets",
+        "ar": "لمقابس إنتل وAMD",
+        "icon": "Cpu"
+      },
+      {
+        "en": "Braided tubing",
+        "ar": "أنابيب مجدولة",
+        "icon": "Sparkles"
+      }
+    ],
+    "relatedIds": [
+      "gigabyte-x670e-aorus-motherboard",
+      "corsair-vengeance-lpx-ddr4",
+      "azza-850w-gold-psu"
+    ]
+  },
+  {
+    "id": "samsung-odyssey-g4-27",
+    "slug": "samsung-odyssey-g4-27",
+    "categoryId": "monitors",
+    "brandId": "samsung",
+    "name": {
+      "en": "Samsung Odyssey G4 27″ Gaming Monitor",
+      "ar": "شاشة ألعاب سامسونغ أوديسي G4 مقاس 27 بوصة"
+    },
+    "summary": {
+      "en": "27″ FHD IPS · 240 Hz · 1 ms",
+      "ar": "27 بوصة FHD IPS · 240 هرتز · 1 مللي ثانية"
+    },
+    "description": {
+      "en": "A 27-inch IPS gaming monitor with a 240 Hz refresh rate and 1 ms response time, on a stand that adjusts for height, tilt and pivot.",
+      "ar": "شاشة ألعاب IPS مقاس 27 بوصة بتردد 240 هرتز وزمن استجابة 1 مللي ثانية، على قاعدة قابلة لتعديل الارتفاع والميل والتدوير."
+    },
+    "price": 279,
+    "originalPrice": 319,
+    "availability": "in-stock",
+    "featured": true,
+    "arrivalDate": "2026-11-30",
+    "images": [
+      "/images/products/odyssey.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Model",
+          "ar": "الطراز"
+        },
+        "value": {
+          "en": "Odyssey G4 (G40B)",
+          "ar": "أوديسي G4 (G40B)"
+        }
+      },
+      {
+        "label": {
+          "en": "Panel",
+          "ar": "اللوحة"
+        },
+        "value": {
+          "en": "27″ IPS, 1920 × 1080",
+          "ar": "IPS مقاس 27 بوصة، 1920 × 1080"
+        }
+      },
+      {
+        "label": {
+          "en": "Refresh rate",
+          "ar": "معدل التحديث"
+        },
+        "value": {
+          "en": "240 Hz",
+          "ar": "240 هرتز"
+        }
+      },
+      {
+        "label": {
+          "en": "Inputs",
+          "ar": "المداخل"
+        },
+        "value": {
+          "en": "DisplayPort 1.2, 2 × HDMI 2.0",
+          "ar": "DisplayPort 1.2 و2 × HDMI 2.0"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "240 Hz IPS panel",
+        "ar": "لوحة IPS بتردد 240 هرتز",
+        "icon": "Monitor"
+      },
+      {
+        "en": "Height-adjustable stand",
+        "ar": "قاعدة قابلة لتعديل الارتفاع",
+        "icon": "Sparkles"
+      }
+    ],
+    "relatedIds": [
+      "pixel-hub-gaming-pc-rtx-4070-super",
+      "msi-clutch-gm30",
+      "dxracer-formula-gaming-chair"
+    ]
+  },
+  {
+    "id": "lg-27-4k-uhd-monitor",
+    "slug": "lg-27-4k-uhd-monitor",
+    "categoryId": "monitors",
+    "brandId": "lg",
+    "name": {
+      "en": "LG 27″ 4K UHD IPS Monitor",
+      "ar": "شاشة LG مقاس 27 بوصة بدقة 4K UHD"
+    },
+    "summary": {
+      "en": "3840 × 2160 · IPS · USB-C",
+      "ar": "3840 × 2160 · IPS · USB-C"
+    },
+    "description": {
+      "en": "A slim 27-inch 4K IPS monitor for design, office work and study, with sharp text, accurate colour and a single USB-C cable for laptops.",
+      "ar": "شاشة 4K IPS رفيعة مقاس 27 بوصة للتصميم والعمل المكتبي والدراسة، بنصوص واضحة وألوان دقيقة وكابل USB-C واحد للابتوب."
+    },
+    "price": 399,
+    "availability": "in-stock",
+    "featured": false,
+    "arrivalDate": "2026-10-22",
+    "images": [
+      "/images/products/lg-monitor.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Panel",
+          "ar": "اللوحة"
+        },
+        "value": {
+          "en": "27″ IPS, 3840 × 2160",
+          "ar": "IPS مقاس 27 بوصة، 3840 × 2160"
+        }
+      },
+      {
+        "label": {
+          "en": "Refresh rate",
+          "ar": "معدل التحديث"
+        },
+        "value": {
+          "en": "60 Hz",
+          "ar": "60 هرتز"
+        }
+      },
+      {
+        "label": {
+          "en": "Inputs",
+          "ar": "المداخل"
+        },
+        "value": {
+          "en": "USB-C, DisplayPort, 2 × HDMI",
+          "ar": "USB-C وDisplayPort و2 × HDMI"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "4K UHD resolution",
+        "ar": "دقة 4K UHD",
+        "icon": "Monitor"
+      },
+      {
+        "en": "USB-C laptop charging",
+        "ar": "شحن اللابتوب عبر USB-C",
+        "icon": "BatteryCharging"
+      }
+    ],
+    "relatedIds": [
+      "apple-macbook-air-13-m3",
+      "iru-mini-pc-core-i5",
+      "logitech-streamcam"
+    ]
+  },
+  {
+    "id": "msi-vigor-gk50-elite",
+    "slug": "msi-vigor-gk50-elite",
+    "categoryId": "keyboards-mice",
+    "brandId": "msi",
+    "name": {
+      "en": "MSI Vigor GK50 Elite Mechanical Keyboard",
+      "ar": "لوحة مفاتيح ميكانيكية MSI Vigor GK50 Elite"
+    },
+    "summary": {
+      "en": "Clicky switches · Per-key RGB",
+      "ar": "مفاتيح بنقرة مسموعة · إضاءة RGB لكل مفتاح"
+    },
+    "description": {
+      "en": "A full-size mechanical gaming keyboard with clicky switches, a brushed-metal top plate and per-key RGB lighting.",
+      "ar": "لوحة مفاتيح ميكانيكية كاملة الحجم للألعاب بمفاتيح ذات نقرة مسموعة ولوح علوي معدني مصقول وإضاءة RGB لكل مفتاح."
+    },
+    "price": 69,
+    "availability": "in-stock",
+    "featured": false,
+    "arrivalDate": "2026-11-16",
+    "images": [
+      "/images/products/msi-keyboard.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Switches",
+          "ar": "المفاتيح"
+        },
+        "value": {
+          "en": "Clicky mechanical",
+          "ar": "ميكانيكية بنقرة مسموعة"
+        }
+      },
+      {
+        "label": {
+          "en": "Layout",
+          "ar": "التخطيط"
+        },
+        "value": {
+          "en": "Full size, English",
+          "ar": "كامل الحجم، إنجليزي"
+        }
+      },
+      {
+        "label": {
+          "en": "Connection",
+          "ar": "التوصيل"
+        },
+        "value": {
+          "en": "Wired USB",
+          "ar": "سلكي USB"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "Per-key RGB lighting",
+        "ar": "إضاءة RGB لكل مفتاح",
+        "icon": "Sparkles"
+      }
+    ],
+    "relatedIds": [
+      "msi-clutch-gm30",
+      "msi-immerse-gh30",
+      "pixel-hub-xl-desk-mat"
+    ]
+  },
+  {
+    "id": "msi-clutch-gm30",
+    "slug": "msi-clutch-gm30",
+    "categoryId": "keyboards-mice",
+    "brandId": "msi",
+    "name": {
+      "en": "MSI Clutch GM30 Gaming Mouse",
+      "ar": "ماوس ألعاب MSI Clutch GM30"
+    },
+    "summary": {
+      "en": "6,200 DPI · 6 buttons · RGB",
+      "ar": "6200 نقطة لكل بوصة · 6 أزرار · RGB"
+    },
+    "description": {
+      "en": "A right-handed wired gaming mouse with a textured grip, two side buttons and adjustable sensitivity up to 6,200 DPI.",
+      "ar": "ماوس ألعاب سلكي لليد اليمنى بمقبض محكم وزرّين جانبيين وحساسية قابلة للتعديل حتى 6200 نقطة لكل بوصة."
+    },
+    "price": 29,
+    "availability": "in-stock",
+    "featured": false,
+    "arrivalDate": "2026-11-16",
+    "images": [
+      "/images/products/msi-mouse.webp",
+      "/images/products/msi-mouse-2.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Sensor",
+          "ar": "المستشعر"
+        },
+        "value": {
+          "en": "Optical, up to 6,200 DPI",
+          "ar": "بصري حتى 6200 نقطة لكل بوصة"
+        }
+      },
+      {
+        "label": {
+          "en": "Buttons",
+          "ar": "الأزرار"
+        },
+        "value": {
+          "en": "6",
+          "ar": "6"
+        }
+      },
+      {
+        "label": {
+          "en": "Connection",
+          "ar": "التوصيل"
+        },
+        "value": {
+          "en": "Wired USB",
+          "ar": "سلكي USB"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "Ergonomic right-hand shape",
+        "ar": "تصميم مريح لليد اليمنى",
+        "icon": "Sparkles"
+      }
+    ],
+    "relatedIds": [
+      "msi-vigor-gk50-elite",
+      "pixel-hub-xl-desk-mat",
+      "msi-immerse-gh30"
+    ]
+  },
+  {
+    "id": "logitech-pebble-m350",
+    "slug": "logitech-pebble-m350",
+    "categoryId": "keyboards-mice",
+    "brandId": "logitech",
+    "name": {
+      "en": "Logitech Pebble M350 Wireless Mouse",
+      "ar": "ماوس لاسلكي لوجيتك Pebble M350"
+    },
+    "summary": {
+      "en": "Silent clicks · Bluetooth or USB receiver",
+      "ar": "نقرات صامتة · بلوتوث أو مستقبل USB"
+    },
+    "description": {
+      "en": "A slim, quiet wireless mouse that fits in any bag. Connect it with Bluetooth or the small USB receiver.",
+      "ar": "ماوس لاسلكي رفيع وهادئ يناسب أي حقيبة. يتصل عبر البلوتوث أو مستقبل USB الصغير."
+    },
+    "price": 25,
+    "availability": "in-stock",
+    "featured": false,
+    "arrivalDate": "2026-12-01",
+    "images": [
+      "/images/products/pebble-mouse.webp",
+      "/images/products/pebble-mouse-2.webp",
+      "/images/products/pebble-mouse-3.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Connection",
+          "ar": "التوصيل"
+        },
+        "value": {
+          "en": "Bluetooth or USB receiver",
+          "ar": "بلوتوث أو مستقبل USB"
+        }
+      },
+      {
+        "label": {
+          "en": "Battery",
+          "ar": "البطارية"
+        },
+        "value": {
+          "en": "1 × AA (included)",
+          "ar": "بطارية AA واحدة (مرفقة)"
+        }
+      },
+      {
+        "label": {
+          "en": "Clicks",
+          "ar": "النقرات"
+        },
+        "value": {
+          "en": "Silent",
+          "ar": "صامتة"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "Runs on one AA battery",
+        "ar": "يعمل ببطارية AA واحدة",
+        "icon": "BatteryCharging"
+      },
+      {
+        "en": "Silent clicks",
+        "ar": "نقرات صامتة",
+        "icon": "Sparkles"
+      }
+    ],
+    "options": [
+      {
+        "id": "color",
+        "label": {
+          "en": "Color",
+          "ar": "اللون"
+        },
+        "values": [
+          {
+            "id": "graphite",
+            "label": {
+              "en": "Graphite",
+              "ar": "غرافيت"
+            },
+            "swatch": "#3A3D44"
+          },
+          {
+            "id": "bluegrey",
+            "label": {
+              "en": "Blue Grey",
+              "ar": "أزرق رمادي"
+            },
+            "swatch": "#6F92B0"
+          },
+          {
+            "id": "offwhite",
+            "label": {
+              "en": "Off-white",
+              "ar": "أبيض عاجي"
+            },
+            "swatch": "#E9E6DE"
+          },
+          {
+            "id": "rose",
+            "label": {
+              "en": "Rose",
+              "ar": "وردي"
+            },
+            "swatch": "#D9AEA6"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "id": "graphite",
+        "options": {
+          "color": "graphite"
+        },
+        "price": 25,
+        "availability": "in-stock"
+      },
+      {
+        "id": "bluegrey",
+        "options": {
+          "color": "bluegrey"
+        },
+        "price": 25,
+        "availability": "in-stock"
+      },
+      {
+        "id": "offwhite",
+        "options": {
+          "color": "offwhite"
+        },
+        "price": 25,
+        "availability": "in-stock"
+      },
+      {
+        "id": "rose",
+        "options": {
+          "color": "rose"
+        },
+        "price": 25,
+        "availability": "limited"
+      }
+    ],
+    "relatedIds": [
+      "logitech-pebble-2-combo",
+      "apple-macbook-air-13-m3",
+      "pixel-hub-usb-c-hub"
+    ]
+  },
+  {
+    "id": "logitech-pebble-2-combo",
+    "slug": "logitech-pebble-2-combo",
+    "categoryId": "keyboards-mice",
+    "brandId": "logitech",
+    "name": {
+      "en": "Logitech Pebble 2 Combo",
+      "ar": "طقم لوجيتك Pebble 2"
+    },
+    "summary": {
+      "en": "Wireless keyboard + mouse · Bluetooth",
+      "ar": "لوحة مفاتيح وماوس لاسلكيان · بلوتوث"
+    },
+    "description": {
+      "en": "A compact wireless keyboard and matching silent mouse that pair with up to three devices each and switch between them at the press of a button.",
+      "ar": "لوحة مفاتيح لاسلكية صغيرة مع ماوس صامت مطابق، يتصل كل منهما بثلاثة أجهزة ويبدّل بينها بضغطة زر."
+    },
+    "price": 69,
+    "originalPrice": 79,
+    "availability": "in-stock",
+    "featured": false,
+    "arrivalDate": "2026-11-25",
+    "images": [
+      "/images/products/pebble-combo.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Includes",
+          "ar": "المحتويات"
+        },
+        "value": {
+          "en": "Pebble Keys 2 K380s keyboard, Pebble Mouse 2 M350s",
+          "ar": "لوحة مفاتيح Pebble Keys 2 K380s وماوس Pebble Mouse 2 M350s"
+        }
+      },
+      {
+        "label": {
+          "en": "Connection",
+          "ar": "التوصيل"
+        },
+        "value": {
+          "en": "Bluetooth, up to 3 devices",
+          "ar": "بلوتوث لما يصل إلى 3 أجهزة"
+        }
+      },
+      {
+        "label": {
+          "en": "Layout",
+          "ar": "التخطيط"
+        },
+        "value": {
+          "en": "Compact, English",
+          "ar": "مضغوط، إنجليزي"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "Easy-Switch for 3 devices",
+        "ar": "تبديل سهل بين 3 أجهزة",
+        "icon": "Sparkles"
+      }
+    ],
+    "relatedIds": [
+      "logitech-pebble-m350",
+      "iru-mini-pc-core-i5",
+      "lg-27-4k-uhd-monitor"
+    ]
+  },
+  {
+    "id": "acer-wired-keyboard-mouse-combo",
+    "slug": "acer-wired-keyboard-mouse-combo",
+    "categoryId": "keyboards-mice",
+    "brandId": "acer",
+    "name": {
+      "en": "Acer Wired Keyboard & Mouse Combo",
+      "ar": "طقم لوحة مفاتيح وماوس سلكي من أيسر"
+    },
+    "summary": {
+      "en": "USB · Full size · Choice of layout",
+      "ar": "USB · كامل الحجم · تخطيط حسب الطلب"
+    },
+    "description": {
+      "en": "A plug-and-play USB keyboard and mouse set for offices, schools and home computers.",
+      "ar": "طقم لوحة مفاتيح وماوس USB جاهز للاستخدام مباشرة في المكاتب والمدارس والكمبيوترات المنزلية."
+    },
+    "price": 15,
+    "availability": "in-stock",
+    "featured": false,
+    "arrivalDate": "2026-10-10",
+    "images": [
+      "/images/products/acer-combo.webp",
+      "/images/products/acer-combo-2.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Connection",
+          "ar": "التوصيل"
+        },
+        "value": {
+          "en": "Wired USB",
+          "ar": "سلكي USB"
+        }
+      },
+      {
+        "label": {
+          "en": "Keyboard",
+          "ar": "لوحة المفاتيح"
+        },
+        "value": {
+          "en": "Full size with number pad",
+          "ar": "كاملة الحجم مع لوحة أرقام"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "Plug and play",
+        "ar": "توصيل وتشغيل مباشر",
+        "icon": "Sparkles"
+      }
+    ],
+    "options": [
+      {
+        "id": "layout",
+        "label": {
+          "en": "Key layout",
+          "ar": "تخطيط المفاتيح"
+        },
+        "values": [
+          {
+            "id": "english",
+            "label": {
+              "en": "English",
+              "ar": "إنجليزي"
+            }
+          },
+          {
+            "id": "arabic",
+            "label": {
+              "en": "Arabic / English",
+              "ar": "عربي / إنجليزي"
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "id": "english",
+        "options": {
+          "layout": "english"
+        },
+        "price": 15,
+        "availability": "in-stock"
+      },
+      {
+        "id": "arabic",
+        "options": {
+          "layout": "arabic"
+        },
+        "price": 15,
+        "availability": "in-stock"
+      }
+    ],
+    "relatedIds": [
+      "iru-mini-pc-core-i5",
+      "tenda-f3-n300-router",
+      "pixel-hub-xl-desk-mat"
+    ]
+  },
+  {
+    "id": "apple-airpods-max",
+    "slug": "apple-airpods-max",
+    "categoryId": "audio",
+    "brandId": "apple",
+    "name": {
+      "en": "Apple AirPods Max",
+      "ar": "آبل AirPods Max"
+    },
+    "summary": {
+      "en": "Pink · USB-C · Active noise cancellation",
+      "ar": "وردي · USB-C · عزل نشط للضوضاء"
+    },
+    "description": {
+      "en": "Over-ear wireless headphones with active noise cancellation, transparency mode and a knit-mesh headband, now charging over USB-C.",
+      "ar": "سماعات لاسلكية فوق الأذن مع عزل نشط للضوضاء ووضع الشفافية وحزام رأس شبكي، وتُشحن الآن عبر USB-C."
+    },
+    "price": 549,
+    "availability": "in-stock",
+    "featured": true,
+    "arrivalDate": "2026-12-06",
+    "images": [
+      "/images/products/airpods-max.webp",
+      "/images/products/airpods-max-2.webp",
+      "/images/products/airpods-max-3.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Type",
+          "ar": "النوع"
+        },
+        "value": {
+          "en": "Over-ear, wireless",
+          "ar": "فوق الأذن، لاسلكية"
+        }
+      },
+      {
+        "label": {
+          "en": "Noise control",
+          "ar": "التحكم بالضوضاء"
+        },
+        "value": {
+          "en": "Active noise cancellation, transparency",
+          "ar": "عزل نشط للضوضاء ووضع الشفافية"
+        }
+      },
+      {
+        "label": {
+          "en": "Charging",
+          "ar": "الشحن"
+        },
+        "value": {
+          "en": "USB-C",
+          "ar": "USB-C"
+        }
+      },
+      {
+        "label": {
+          "en": "Color",
+          "ar": "اللون"
+        },
+        "value": {
+          "en": "Pink",
+          "ar": "وردي"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "Active noise cancellation",
+        "ar": "عزل نشط للضوضاء",
+        "icon": "Headphones"
+      },
+      {
+        "en": "USB-C charging",
+        "ar": "شحن USB-C",
+        "icon": "BatteryCharging"
+      }
+    ],
+    "relatedIds": [
+      "apple-macbook-air-13-m3",
+      "logitech-g-astro-a50",
+      "pixel-hub-usb-c-hub"
+    ]
+  },
+  {
+    "id": "logitech-g-astro-a50",
+    "slug": "logitech-g-astro-a50",
+    "categoryId": "audio",
+    "brandId": "logitech",
+    "name": {
+      "en": "Logitech G ASTRO A50 Wireless Headset",
+      "ar": "سماعة ألعاب لاسلكية Logitech G ASTRO A50"
+    },
+    "summary": {
+      "en": "White · Charging base station",
+      "ar": "أبيض · قاعدة شحن"
+    },
+    "description": {
+      "en": "A wireless gaming headset that docks on its own base station to charge, with a flip-to-mute microphone and on-ear game and chat balance.",
+      "ar": "سماعة ألعاب لاسلكية تُشحن على قاعدتها الخاصة، مع ميكروفون يُكتم بالرفع وتحكم على السماعة في توازن صوت اللعبة والدردشة."
+    },
+    "price": 299,
+    "availability": "in-stock",
+    "featured": true,
+    "arrivalDate": "2026-12-08",
+    "images": [
+      "/images/products/astro-a50.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Connection",
+          "ar": "التوصيل"
+        },
+        "value": {
+          "en": "Wireless via base station",
+          "ar": "لاسلكي عبر القاعدة"
+        }
+      },
+      {
+        "label": {
+          "en": "Microphone",
+          "ar": "الميكروفون"
+        },
+        "value": {
+          "en": "Flip-to-mute boom",
+          "ar": "ذراع يُكتم بالرفع"
+        }
+      },
+      {
+        "label": {
+          "en": "Color",
+          "ar": "اللون"
+        },
+        "value": {
+          "en": "White",
+          "ar": "أبيض"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "Game / chat balance",
+        "ar": "توازن اللعبة والدردشة",
+        "icon": "Headphones"
+      },
+      {
+        "en": "Charging base station",
+        "ar": "قاعدة شحن",
+        "icon": "BatteryCharging"
+      }
+    ],
+    "relatedIds": [
+      "pixel-hub-gaming-pc-rtx-4070-super",
+      "acer-predator-helios-neo-16",
+      "dxracer-formula-gaming-chair"
+    ]
+  },
+  {
+    "id": "msi-immerse-gh30",
+    "slug": "msi-immerse-gh30",
+    "categoryId": "audio",
+    "brandId": "msi",
+    "name": {
+      "en": "MSI Immerse GH30 Gaming Headset",
+      "ar": "سماعة ألعاب MSI Immerse GH30"
+    },
+    "summary": {
+      "en": "Wired · 3.5 mm · Detachable mic",
+      "ar": "سلكية · 3.5 مم · ميكروفون قابل للفصل"
+    },
+    "description": {
+      "en": "A lightweight wired headset with 40 mm drivers, soft ear cushions and a detachable microphone. Works with PCs, laptops and consoles.",
+      "ar": "سماعة سلكية خفيفة بمكبّرات 40 مم ووسائد أذن ناعمة وميكروفون قابل للفصل. تعمل مع الكمبيوتر واللابتوب وأجهزة الألعاب."
+    },
+    "price": 39,
+    "availability": "in-stock",
+    "featured": false,
+    "arrivalDate": "2026-11-16",
+    "images": [
+      "/images/products/msi-headset.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Drivers",
+          "ar": "المكبّرات"
+        },
+        "value": {
+          "en": "40 mm",
+          "ar": "40 مم"
+        }
+      },
+      {
+        "label": {
+          "en": "Connection",
+          "ar": "التوصيل"
+        },
+        "value": {
+          "en": "3.5 mm jack",
+          "ar": "مقبس 3.5 مم"
+        }
+      },
+      {
+        "label": {
+          "en": "Microphone",
+          "ar": "الميكروفون"
+        },
+        "value": {
+          "en": "Detachable",
+          "ar": "قابل للفصل"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "40 mm drivers",
+        "ar": "مكبّرات 40 مم",
+        "icon": "Headphones"
+      }
+    ],
+    "relatedIds": [
+      "msi-clutch-gm30",
+      "msi-vigor-gk50-elite",
+      "acer-predator-helios-neo-16"
+    ]
+  },
+  {
+    "id": "dxracer-formula-gaming-chair",
+    "slug": "dxracer-formula-gaming-chair",
+    "categoryId": "gaming",
+    "brandId": "dxracer",
+    "name": {
+      "en": "DXRacer Formula Gaming Chair",
+      "ar": "كرسي ألعاب DXRacer Formula"
+    },
+    "summary": {
+      "en": "White & orange · Head and lumbar pillows",
+      "ar": "أبيض وبرتقالي · وسادتا رأس وظهر"
+    },
+    "description": {
+      "en": "A racing-style gaming chair in white and orange with a reclining backrest, adjustable armrests and removable head and lumbar pillows.",
+      "ar": "كرسي ألعاب بتصميم سباقات باللونين الأبيض والبرتقالي، بظهر قابل للإمالة ومساند أذرع قابلة للتعديل ووسادتين للرأس والظهر قابلتين للإزالة."
+    },
+    "price": 329,
+    "originalPrice": 369,
+    "availability": "in-stock",
+    "featured": false,
+    "arrivalDate": "2026-11-05",
+    "images": [
+      "/images/products/dxracer.webp",
+      "/images/products/dxracer-2.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Upholstery",
+          "ar": "التنجيد"
+        },
+        "value": {
+          "en": "PU leather",
+          "ar": "جلد صناعي PU"
+        }
+      },
+      {
+        "label": {
+          "en": "Backrest",
+          "ar": "الظهر"
+        },
+        "value": {
+          "en": "Reclining",
+          "ar": "قابل للإمالة"
+        }
+      },
+      {
+        "label": {
+          "en": "Includes",
+          "ar": "المحتويات"
+        },
+        "value": {
+          "en": "Head pillow, lumbar pillow",
+          "ar": "وسادة رأس ووسادة ظهر"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "Reclining backrest",
+        "ar": "ظهر قابل للإمالة",
+        "icon": "Sparkles"
+      }
+    ],
+    "relatedIds": [
+      "pixel-hub-xl-desk-mat",
+      "samsung-odyssey-g4-27",
+      "logitech-g-astro-a50"
+    ]
+  },
+  {
+    "id": "pixel-hub-xl-desk-mat",
+    "slug": "pixel-hub-xl-desk-mat",
+    "categoryId": "gaming",
+    "brandId": "pixel-hub",
+    "name": {
+      "en": "PIXEL HUB XL Desk Mat",
+      "ar": "لبّادة مكتب كبيرة من بيكسل هَب"
+    },
+    "summary": {
+      "en": "Smooth cloth · Stitched edges",
+      "ar": "قماش ناعم · حواف مخيطة"
+    },
+    "description": {
+      "en": "A large cloth desk mat with a non-slip rubber base and stitched edges, with room for a full-size keyboard and plenty of mouse movement.",
+      "ar": "لبّادة مكتب قماشية كبيرة بقاعدة مطاطية مانعة للانزلاق وحواف مخيطة، تتسع للوحة مفاتيح كاملة ومساحة واسعة لحركة الماوس."
+    },
+    "price": 12,
+    "availability": "in-stock",
+    "featured": false,
+    "arrivalDate": "2026-12-03",
+    "images": [
+      "/images/products/desk-mat.webp",
+      "/images/products/desk-mat-2.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Surface",
+          "ar": "السطح"
+        },
+        "value": {
+          "en": "Smooth cloth",
+          "ar": "قماش ناعم"
+        }
+      },
+      {
+        "label": {
+          "en": "Base",
+          "ar": "القاعدة"
+        },
+        "value": {
+          "en": "Non-slip rubber",
+          "ar": "مطاط مانع للانزلاق"
+        }
+      },
+      {
+        "label": {
+          "en": "Thickness",
+          "ar": "السماكة"
+        },
+        "value": {
+          "en": "3 mm",
+          "ar": "3 مم"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "Stitched edges",
+        "ar": "حواف مخيطة",
+        "icon": "Sparkles"
+      }
+    ],
+    "options": [
+      {
+        "id": "size",
+        "label": {
+          "en": "Size",
+          "ar": "المقاس"
+        },
+        "values": [
+          {
+            "id": "800x300",
+            "label": {
+              "en": "800 × 300 mm",
+              "ar": "800 × 300 مم"
+            }
+          },
+          {
+            "id": "900x400",
+            "label": {
+              "en": "900 × 400 mm",
+              "ar": "900 × 400 مم"
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "id": "800x300",
+        "options": {
+          "size": "800x300"
+        },
+        "price": 12,
+        "availability": "in-stock"
+      },
+      {
+        "id": "900x400",
+        "options": {
+          "size": "900x400"
+        },
+        "price": 15,
+        "availability": "in-stock"
+      }
+    ],
+    "relatedIds": [
+      "msi-clutch-gm30",
+      "msi-vigor-gk50-elite",
+      "dxracer-formula-gaming-chair"
+    ]
+  },
+  {
+    "id": "sandisk-extreme-portable-ssd",
+    "slug": "sandisk-extreme-portable-ssd",
+    "categoryId": "storage",
+    "brandId": "sandisk",
+    "name": {
+      "en": "SanDisk Extreme Portable SSD",
+      "ar": "قرص SanDisk Extreme Portable SSD"
+    },
+    "summary": {
+      "en": "USB-C · Up to 1,050 MB/s · Drop resistant",
+      "ar": "USB-C · حتى 1050 ميغابايت/ث · مقاوم للسقوط"
+    },
+    "description": {
+      "en": "A pocket-size external SSD with USB-C, read speeds up to 1,050 MB/s and a rugged, drop-resistant shell with a carabiner loop.",
+      "ar": "قرص SSD خارجي بحجم الجيب بمنفذ USB-C وسرعة قراءة حتى 1050 ميغابايت في الثانية وغلاف متين مقاوم للسقوط مع حلقة تعليق."
+    },
+    "price": 119,
+    "availability": "in-stock",
+    "featured": true,
+    "arrivalDate": "2026-11-28",
+    "images": [
+      "/images/products/sandisk-ssd.webp",
+      "/images/products/sandisk-ssd-2.webp",
+      "/images/products/sandisk-ssd-3.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Interface",
+          "ar": "الواجهة"
+        },
+        "value": {
+          "en": "USB 3.2 Gen 2, USB-C",
+          "ar": "USB 3.2 Gen 2 بمنفذ USB-C"
+        }
+      },
+      {
+        "label": {
+          "en": "Read speed",
+          "ar": "سرعة القراءة"
+        },
+        "value": {
+          "en": "Up to 1,050 MB/s",
+          "ar": "حتى 1050 ميغابايت/ث"
+        }
+      },
+      {
+        "label": {
+          "en": "In the box",
+          "ar": "في العلبة"
+        },
+        "value": {
+          "en": "USB-C to USB-C and USB-C to USB-A cables",
+          "ar": "كابل USB-C إلى USB-C وكابل USB-C إلى USB-A"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "Drop-resistant shell",
+        "ar": "غلاف مقاوم للسقوط",
+        "icon": "Sparkles"
+      }
+    ],
+    "options": [
+      {
+        "id": "storage",
+        "label": {
+          "en": "Storage",
+          "ar": "التخزين"
+        },
+        "values": [
+          {
+            "id": "1tb",
+            "label": {
+              "en": "1 TB",
+              "ar": "١ تيرابايت"
+            }
+          },
+          {
+            "id": "2tb",
+            "label": {
+              "en": "2 TB",
+              "ar": "٢ تيرابايت"
+            }
+          },
+          {
+            "id": "4tb",
+            "label": {
+              "en": "4 TB",
+              "ar": "٤ تيرابايت"
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "id": "1tb",
+        "options": {
+          "storage": "1tb"
+        },
+        "price": 119,
+        "availability": "in-stock"
+      },
+      {
+        "id": "2tb",
+        "options": {
+          "storage": "2tb"
+        },
+        "price": 189,
+        "availability": "in-stock"
+      },
+      {
+        "id": "4tb",
+        "options": {
+          "storage": "4tb"
+        },
+        "price": 329,
+        "availability": "out-of-stock"
+      }
+    ],
+    "relatedIds": [
+      "apple-macbook-air-13-m3",
+      "pixel-hub-usb-c-hub",
+      "acer-predator-helios-neo-16"
+    ]
+  },
+  {
+    "id": "xiaomi-router-ac1200",
+    "slug": "xiaomi-router-ac1200",
+    "categoryId": "networking",
+    "brandId": "xiaomi",
+    "name": {
+      "en": "Xiaomi Router AC1200",
+      "ar": "راوتر شاومي AC1200"
+    },
+    "summary": {
+      "en": "Dual-band Wi-Fi · 4 antennas",
+      "ar": "Wi-Fi ثنائي النطاق · 4 هوائيات"
+    },
+    "description": {
+      "en": "A dual-band home router with four external antennas and gigabit ports, set up and managed from the Mi WiFi app.",
+      "ar": "راوتر منزلي ثنائي النطاق بأربعة هوائيات خارجية ومنافذ غيغابت، يُضبط ويُدار من تطبيق Mi WiFi."
+    },
+    "price": 35,
+    "availability": "in-stock",
+    "featured": false,
+    "arrivalDate": "2026-10-18",
+    "images": [
+      "/images/products/xiaomi-router.webp",
+      "/images/products/xiaomi-router-2.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Wi-Fi",
+          "ar": "الواي فاي"
+        },
+        "value": {
+          "en": "AC1200 dual-band (2.4 / 5 GHz)",
+          "ar": "AC1200 ثنائي النطاق (2.4 / 5 غيغاهرتز)"
+        }
+      },
+      {
+        "label": {
+          "en": "Ports",
+          "ar": "المنافذ"
+        },
+        "value": {
+          "en": "1 × WAN, 2 × LAN, gigabit",
+          "ar": "منفذ WAN ومنفذا LAN بسرعة غيغابت"
+        }
+      },
+      {
+        "label": {
+          "en": "Antennas",
+          "ar": "الهوائيات"
+        },
+        "value": {
+          "en": "4 external",
+          "ar": "4 خارجية"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "App setup in minutes",
+        "ar": "إعداد سريع عبر التطبيق",
+        "icon": "Sparkles"
+      }
+    ],
+    "relatedIds": [
+      "tenda-f3-n300-router",
+      "iru-mini-pc-core-i5",
+      "logitech-streamcam"
+    ]
+  },
+  {
+    "id": "tenda-f3-n300-router",
+    "slug": "tenda-f3-n300-router",
+    "categoryId": "networking",
+    "brandId": "tenda",
+    "name": {
+      "en": "Tenda F3 N300 Wi-Fi Router",
+      "ar": "راوتر Tenda F3 N300"
+    },
+    "summary": {
+      "en": "2.4 GHz · 3 antennas · Easy setup",
+      "ar": "2.4 غيغاهرتز · 3 هوائيات · إعداد سهل"
+    },
+    "description": {
+      "en": "An affordable 300 Mbps router for small homes and shops, with three antennas and simple browser or app setup.",
+      "ar": "راوتر اقتصادي بسرعة 300 ميغابت في الثانية للمنازل والمحلات الصغيرة، بثلاثة هوائيات وإعداد بسيط من المتصفح أو التطبيق."
+    },
+    "price": 19,
+    "availability": "in-stock",
+    "featured": false,
+    "arrivalDate": "2026-10-05",
+    "images": [
+      "/images/products/tenda-router.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Wi-Fi",
+          "ar": "الواي فاي"
+        },
+        "value": {
+          "en": "N300, 2.4 GHz",
+          "ar": "N300 بتردد 2.4 غيغاهرتز"
+        }
+      },
+      {
+        "label": {
+          "en": "Ports",
+          "ar": "المنافذ"
+        },
+        "value": {
+          "en": "1 × WAN, 3 × LAN (10/100)",
+          "ar": "منفذ WAN و3 منافذ LAN (10/100)"
+        }
+      },
+      {
+        "label": {
+          "en": "Antennas",
+          "ar": "الهوائيات"
+        },
+        "value": {
+          "en": "3 external",
+          "ar": "3 خارجية"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "Budget home Wi-Fi",
+        "ar": "واي فاي اقتصادي للمنزل",
+        "icon": "Sparkles"
+      }
+    ],
+    "relatedIds": [
+      "xiaomi-router-ac1200",
+      "acer-wired-keyboard-mouse-combo",
+      "pixel-hub-usb-c-hub"
+    ]
+  },
+  {
+    "id": "pixel-hub-usb-c-hub",
+    "slug": "pixel-hub-usb-c-hub",
+    "categoryId": "accessories",
+    "brandId": "pixel-hub",
+    "name": {
+      "en": "PIXEL HUB 7-in-1 USB-C Hub",
+      "ar": "موزّع USB-C بسبعة منافذ من بيكسل هَب"
+    },
+    "summary": {
+      "en": "HDMI 4K · USB-A · SD · USB-C PD",
+      "ar": "HDMI 4K · USB-A · SD · شحن USB-C PD"
+    },
+    "description": {
+      "en": "An aluminium USB-C hub that adds HDMI, USB-A, SD and microSD card slots and pass-through charging to laptops with USB-C.",
+      "ar": "موزّع USB-C من الألومنيوم يضيف منفذ HDMI ومنافذ USB-A وقارئ بطاقات SD وmicroSD وشحناً مستمراً للابتوبات المزودة بمنفذ USB-C."
+    },
+    "price": 29,
+    "availability": "in-stock",
+    "featured": false,
+    "arrivalDate": "2026-12-02",
+    "images": [
+      "/images/products/usb-c-hub.webp",
+      "/images/products/usb-c-hub-2.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Ports",
+          "ar": "المنافذ"
+        },
+        "value": {
+          "en": "HDMI (4K 30 Hz), 2 × USB-A 3.0, SD, microSD, USB-C PD",
+          "ar": "HDMI (4K 30 هرتز) و2 × USB-A 3.0 وSD وmicroSD وUSB-C PD"
+        }
+      },
+      {
+        "label": {
+          "en": "Charging pass-through",
+          "ar": "الشحن المستمر"
+        },
+        "value": {
+          "en": "Up to 100 W",
+          "ar": "حتى 100 واط"
+        }
+      },
+      {
+        "label": {
+          "en": "Body",
+          "ar": "الهيكل"
+        },
+        "value": {
+          "en": "Aluminium",
+          "ar": "ألومنيوم"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "4K HDMI output",
+        "ar": "مخرج HDMI بدقة 4K",
+        "icon": "Monitor"
+      },
+      {
+        "en": "100 W pass-through",
+        "ar": "شحن مستمر 100 واط",
+        "icon": "BatteryCharging"
+      }
+    ],
+    "relatedIds": [
+      "apple-macbook-air-13-m3",
+      "sandisk-extreme-portable-ssd",
+      "lg-27-4k-uhd-monitor"
+    ]
+  },
+  {
+    "id": "logitech-streamcam",
+    "slug": "logitech-streamcam",
+    "categoryId": "accessories",
+    "brandId": "logitech",
+    "name": {
+      "en": "Logitech StreamCam",
+      "ar": "كاميرا لوجيتك StreamCam"
+    },
+    "summary": {
+      "en": "1080p 60 fps · USB-C · Graphite",
+      "ar": "1080p بمعدل 60 إطاراً · USB-C · غرافيت"
+    },
+    "description": {
+      "en": "A USB-C webcam for streaming, video calls and online classes, recording smooth 1080p video at 60 frames per second with auto-focus.",
+      "ar": "كاميرا ويب بمنفذ USB-C للبث والمكالمات المرئية والدروس عبر الإنترنت، تسجّل فيديو 1080p بمعدل 60 إطاراً في الثانية مع تركيز تلقائي."
+    },
+    "price": 149,
+    "availability": "in-stock",
+    "featured": false,
+    "arrivalDate": "2026-11-22",
+    "images": [
+      "/images/products/streamcam.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Video",
+          "ar": "الفيديو"
+        },
+        "value": {
+          "en": "1080p at 60 fps",
+          "ar": "1080p بمعدل 60 إطاراً"
+        }
+      },
+      {
+        "label": {
+          "en": "Connection",
+          "ar": "التوصيل"
+        },
+        "value": {
+          "en": "USB-C (USB 3.1)",
+          "ar": "USB-C (USB 3.1)"
+        }
+      },
+      {
+        "label": {
+          "en": "Mounting",
+          "ar": "التثبيت"
+        },
+        "value": {
+          "en": "Monitor clip or tripod",
+          "ar": "مشبك للشاشة أو حامل ثلاثي"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "1080p 60 fps video",
+        "ar": "فيديو 1080p بمعدل 60 إطاراً",
+        "icon": "Camera"
+      }
+    ],
+    "relatedIds": [
+      "lg-27-4k-uhd-monitor",
+      "logitech-g-astro-a50",
+      "iru-mini-pc-core-i5"
+    ]
+  }
+]

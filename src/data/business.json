@@ -1,0 +1,82 @@
+{
+  "id": "pixel-hub",
+  "name": {
+    "en": "PIXEL HUB",
+    "ar": "بيكسل هَب"
+  },
+  "location": {
+    "en": "Hamra, Beirut",
+    "ar": "الحمرا، بيروت"
+  },
+  "address": {
+    "en": "Hamra, Beirut, Lebanon",
+    "ar": "الحمرا، بيروت، لبنان"
+  },
+  "logo": "/images/branding/mark.svg",
+  "demo": true,
+  "timezone": "Asia/Beirut",
+  "hours": [
+    [],
+    [
+      {
+        "opens": "10:00",
+        "closes": "20:00"
+      }
+    ],
+    [
+      {
+        "opens": "10:00",
+        "closes": "20:00"
+      }
+    ],
+    [
+      {
+        "opens": "10:00",
+        "closes": "20:00"
+      }
+    ],
+    [
+      {
+        "opens": "10:00",
+        "closes": "20:00"
+      }
+    ],
+    [
+      {
+        "opens": "10:00",
+        "closes": "20:00"
+      }
+    ],
+    [
+      {
+        "opens": "10:00",
+        "closes": "20:00"
+      }
+    ]
+  ],
+  "contact": {
+    "phone": "",
+    "whatsapp": "",
+    "instagram": "",
+    "maps": "",
+    "email": ""
+  },
+  "metadata": {
+    "title": {
+      "en": "PIXEL HUB | Computers & Tech Accessories",
+      "ar": "بيكسل هَب | كمبيوترات وإكسسوارات تقنية"
+    },
+    "description": {
+      "en": "Browse gaming PCs, laptops, components, monitors and accessories at PIXEL HUB, and send your order on WhatsApp.",
+      "ar": "تصفّح أجهزة الألعاب واللابتوبات والقطع والشاشات والإكسسوارات في بيكسل هَب، وأرسل طلبك عبر واتساب."
+    }
+  },
+  "delivery": {
+    "en": "Ask about delivery to your area on WhatsApp",
+    "ar": "اسأل عن التوصيل إلى منطقتك عبر واتساب"
+  },
+  "warranty": {
+    "en": "Warranty terms are confirmed for each product before you order",
+    "ar": "تُؤكَّد شروط الكفالة لكل منتج قبل الطلب"
+  }
+}

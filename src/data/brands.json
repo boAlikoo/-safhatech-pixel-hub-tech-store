@@ -1,0 +1,121 @@
+[
+  {
+    "id": "pixel-hub",
+    "name": {
+      "en": "PIXEL HUB",
+      "ar": "بيكسل هَب"
+    }
+  },
+  {
+    "id": "acer",
+    "name": {
+      "en": "Acer",
+      "ar": "أيسر"
+    }
+  },
+  {
+    "id": "apple",
+    "name": {
+      "en": "Apple",
+      "ar": "آبل"
+    }
+  },
+  {
+    "id": "asus",
+    "name": {
+      "en": "ASUS",
+      "ar": "أسوس"
+    }
+  },
+  {
+    "id": "azza",
+    "name": {
+      "en": "AZZA",
+      "ar": "أزا"
+    }
+  },
+  {
+    "id": "corsair",
+    "name": {
+      "en": "Corsair",
+      "ar": "كورسير"
+    }
+  },
+  {
+    "id": "dxracer",
+    "name": {
+      "en": "DXRacer",
+      "ar": "دي إكس ريسر"
+    }
+  },
+  {
+    "id": "gigabyte",
+    "name": {
+      "en": "GIGABYTE",
+      "ar": "جيجابايت"
+    }
+  },
+  {
+    "id": "iru",
+    "name": {
+      "en": "iRU",
+      "ar": "آي آر يو"
+    }
+  },
+  {
+    "id": "lg",
+    "name": {
+      "en": "LG",
+      "ar": "إل جي"
+    }
+  },
+  {
+    "id": "logitech",
+    "name": {
+      "en": "Logitech",
+      "ar": "لوجيتك"
+    }
+  },
+  {
+    "id": "msi",
+    "name": {
+      "en": "MSI",
+      "ar": "إم إس آي"
+    }
+  },
+  {
+    "id": "nvidia",
+    "name": {
+      "en": "NVIDIA",
+      "ar": "إنفيديا"
+    }
+  },
+  {
+    "id": "samsung",
+    "name": {
+      "en": "Samsung",
+      "ar": "سامسونغ"
+    }
+  },
+  {
+    "id": "sandisk",
+    "name": {
+      "en": "SanDisk",
+      "ar": "سانديسك"
+    }
+  },
+  {
+    "id": "tenda",
+    "name": {
+      "en": "Tenda",
+      "ar": "تيندا"
+    }
+  },
+  {
+    "id": "xiaomi",
+    "name": {
+      "en": "Xiaomi",
+      "ar": "شاومي"
+    }
+  }
+]

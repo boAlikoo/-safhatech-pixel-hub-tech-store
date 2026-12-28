@@ -1,0 +1,11 @@
+{
+  "exchangeRate": 89500,
+  "defaultCurrency": "USD",
+  "defaultLanguage": "en",
+  "pageSize": 12,
+  "features": {
+    "favorites": true,
+    "offers": true,
+    "inquiry": true
+  }
+}
